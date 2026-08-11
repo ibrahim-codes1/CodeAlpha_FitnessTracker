@@ -1,0 +1,14 @@
+FITNESS TRACKER — MODERN UI REDESIGN
+
+What changed:
+- Replaced the purple/black low-contrast theme with a modern indigo, green and orange palette.
+- Added complete light and dark mode color resources.
+- Redesigned Dashboard with a daily goal card, three compact metric cards and latest activity.
+- Redesigned Activities with a proper empty state, polished activity cards and floating-style add button.
+- Replaced the native Spinner with a Material exposed dropdown on Add Activity.
+- Hid bottom navigation on Add Activity and added a toolbar back arrow.
+- Redesigned Progress with weekly summary cards and working goal progress.
+- Redesigned Settings with outlined Material fields and persistent SharedPreferences goals.
+- Connected Dashboard and Progress to Room activity data.
+
+Open the FitnessTracker folder in Android Studio, Sync Gradle, Clean Project and Rebuild Project.

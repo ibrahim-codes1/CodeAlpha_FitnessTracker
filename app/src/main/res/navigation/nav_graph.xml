@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.codealpha.fitnesstracker.ui.dashboard.DashboardFragment"
+        android:label="@string/dashboard" />
+
+    <fragment
+        android:id="@+id/activitiesFragment"
+        android:name="com.codealpha.fitnesstracker.ui.dashboard.activities.ActivitiesFragment"
+        android:label="@string/activities">
+
+        <action
+            android:id="@+id/action_activitiesFragment_to_addActivityFragment"
+            app:destination="@id/addActivityFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/progressFragment"
+        android:name="com.codealpha.fitnesstracker.ui.dashboard.progress.ProgressFragment"
+        android:label="@string/progress" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.codealpha.fitnesstracker.ui.dashboard.settings.SettingsFragment"
+        android:label="@string/settings" />
+
+    <fragment
+        android:id="@+id/addActivityFragment"
+        android:name="com.codealpha.fitnesstracker.ui.dashboard.activities.AddActivityFragment"
+        android:label="@string/add_new_activity">
+
+        <argument
+            android:name="activityId"
+            android:defaultValue="-1L"
+            app:argType="long" />
+
+    </fragment>
+
+</navigation>

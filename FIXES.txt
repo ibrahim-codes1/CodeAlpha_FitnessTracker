@@ -1,0 +1,19 @@
+Fitness Tracker — fixes applied
+
+1. Rebuilt res/navigation/nav_graph.xml with a valid <navigation> root,
+   all five fragment destinations, and the Activities -> Add Activity action.
+2. Rebuilt res/values/strings.xml with a valid <resources> root and restored
+   every string used by the layouts/navigation.
+3. Corrected Room package structure:
+   - data/dao/FitnessActivityDao.java
+   - data/database/FitnessDatabase.java
+   - data/repository/FitnessRepository.java
+4. Updated package declarations and imports for DAO, database, and repository.
+5. Fixed the ViewModelProvider import typo in AddActivityFragment.java.
+6. Removed a duplicate Material Components dependency.
+7. Validated XML parsing, string references, Java package paths, internal imports,
+   and navigation fragment class paths.
+
+Open the FitnessTracker folder in Android Studio, allow Gradle sync, then use
+Build > Clean Project and Build > Rebuild Project. If an old Room database is
+installed on the emulator/device, uninstall the old app before running.

@@ -1,0 +1,30 @@
+Fitness Tracker - Total Fixes Applied
+
+1. Dark mode
+- Restored a real light color palette in res/values/colors.xml.
+- Kept the dark palette in res/values-night/colors.xml.
+- Corrected light/dark status-bar and navigation-bar icon settings.
+- Preserved the dark-mode preference and applied it before MainActivity is created.
+
+2. Activity date
+- Replaced the basic DatePickerDialog with MaterialDatePicker.
+- The selected date is always shown on the activity form button.
+- Future dates are disabled.
+- The selected date survives configuration changes.
+
+3. Daily reminder
+- Fixed the Settings layout where the dark-mode card was nested over the reminder card.
+- Daily reminder and dark mode are now separate visible cards.
+- Added Android 13+ notification permission handling.
+- Added notification channel creation.
+- Added "Send test reminder" for immediate testing.
+- Restores the daily 8:00 PM WorkManager schedule when the app starts.
+
+4. Goal refresh
+- Dashboard and Progress now reload saved goals when revisited.
+
+5. Validation
+- All project XML files parse successfully.
+- All View Binding IDs referenced by Java exist in their layouts.
+- Navigation destinations match their Java classes.
+- No Java syntax parse errors were detected by javac (Android symbols unavailable in this environment).

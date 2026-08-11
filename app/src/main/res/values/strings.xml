@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fitness Tracker</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="activities">Activities</string>
+    <string name="progress">Progress</string>
+    <string name="settings">Settings</string>
+    <string name="good_morning">Good morning</string>
+    <string name="good_afternoon">Good afternoon</string>
+    <string name="good_evening">Good evening</string>
+    <string name="today">Today</string>
+    <string name="today_summary">Today’s activity</string>
+    <string name="daily_goal">Daily goal</string>
+    <string name="keep_moving">Keep moving — every little effort counts.</string>
+    <string name="steps">Steps</string>
+    <string name="calories">Calories</string>
+    <string name="workout">Workout</string>
+    <string name="minutes_short">min</string>
+    <string name="kcal">kcal</string>
+    <string name="zero_steps">0 / 10,000</string>
+    <string name="zero_calories">0 / 600 kcal</string>
+    <string name="zero_workout">0 / 45 min</string>
+    <string name="recent_activities">Recent activity</string>
+    <string name="view_all">View all</string>
+    <string name="no_activities">No activity yet</string>
+    <string name="no_activities_message">Log your first workout and it will appear here.</string>
+    <string name="activity_history">Your activities</string>
+    <string name="activity_description">Review all workouts and daily movement in one place.</string>
+    <string name="add_activity">Add activity</string>
+    <string name="weekly_progress">Weekly overview</string>
+    <string name="weekly_description">A quick look at your last seven days.</string>
+    <string name="this_week">This week</string>
+    <string name="total_steps">Total steps</string>
+    <string name="total_calories">Calories burned</string>
+    <string name="total_workout">Workout time</string>
+    <string name="goal_completion">Goal completion</string>
+    <string name="daily_goals">Daily goals</string>
+    <string name="daily_goals_description">Set realistic targets that keep you consistent.</string>
+    <string name="step_goal">Step goal</string>
+    <string name="calorie_goal">Calorie goal</string>
+    <string name="workout_goal">Workout goal</string>
+    <string name="steps_suffix">steps</string>
+    <string name="calories_suffix">kcal</string>
+    <string name="minutes_suffix">minutes</string>
+    <string name="save_goals">Save goals</string>
+    <string name="goals_saved">Goals saved successfully</string>
+    <string name="invalid_goal">Enter a valid value greater than zero</string>
+    <string name="add_new_activity">Add activity</string>
+    <string name="activity_details">Activity details</string>
+    <string name="add_activity_description">Log your workout and keep your progress up to date.</string>
+    <string name="personal_targets">Personal targets</string>
+    <string name="personal_targets_description">Used on your dashboard and weekly progress.</string>
+    <string name="weekly_start">Start your first workout</string>
+    <string name="weekly_low">A strong start — keep going</string>
+    <string name="weekly_good">You’re making great progress</string>
+    <string name="weekly_complete">Weekly goals completed!</string>
+    <string name="select_activity_type">Activity type</string>
+    <string name="duration_minutes">Duration</string>
+    <string name="calories_burned">Calories</string>
+    <string name="steps_count">Steps</string>
+    <string name="activity_date">Date</string>
+    <string name="activity_notes">Notes</string>
+    <string name="optional">Optional</string>
+    <string name="select_date">Select date</string>
+    <string name="save_activity">Save activity</string>
+    <string name="activity_saved">Activity saved successfully</string>
+    <string name="select_activity_error">Please select an activity type</string>
+    <string name="duration_error">Enter a valid workout duration</string>
+    <string name="number_error">Enter a valid non-negative number</string>
+    <string name="duration_helper">Minutes</string>
+    <string name="notes_hint">How did the workout feel?</string>
+    <string name="activity_type_hint">Choose an activity</string>
+    <string name="latest_activity">Latest activity</string>
+    <string name="no_recent_activity">No recent activity</string>
+    <string-array name="activity_types">
+        <item>Walking</item>
+        <item>Running</item>
+        <item>Cycling</item>
+        <item>Gym Workout</item>
+        <item>Swimming</item>
+        <item>Yoga</item>
+        <item>Sports</item>
+        <item>Other</item>
+    </string-array>
+    <string name="delete_activity">Delete activity</string>
+    <string name="delete_activity_message">Delete %1$s from your activity history?</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="activity_deleted">Activity deleted</string>
+    <string name="edit_activity">Edit Activity</string>
+    <string name="update_activity">Update Activity</string>
+    <string name="activity_updated">Activity updated successfully</string>
+    <string name="activity_load_error">Unable to load this activity</string>
+    <string name="daily_steps_chart">Daily steps</string>
+    <string name="daily_steps_chart_description">Your step activity during the last seven days.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_week">Last 7 days</string>
+    <string name="no_filtered_activities">No activities found for this period.</string>
+    <string name="reset_data">Reset activity data</string>
+    <string name="reset_data_message">This will permanently delete all your saved activities. This action cannot be undone.</string>
+    <string name="reset">Reset</string>
+    <string name="data_reset_successfully">All activity data has been deleted</string>
+    <string name="daily_reminder">Daily workout reminder</string>
+    <string name="daily_reminder_description">Receive a reminder every evening around 8:00 PM.</string>
+    <string name="reminder_enabled">Daily reminder enabled</string>
+    <string name="reminder_disabled">Daily reminder disabled</string>
+    <string name="notification_permission_denied">Notification permission is required for reminders</string>
+
+    <string name="reminder_title">Time to move!</string>
+    <string name="reminder_message">Complete today’s workout and keep your fitness streak going.</string>
+    <string name="reminder_channel_name">Fitness reminders</string>
+    <string name="reminder_channel_description">Daily reminders for workouts and fitness activities</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="dark_mode_description">Use a darker theme for comfortable viewing at night.</string>
+    <string name="theme_updated">Theme updated</string>
+
+    <string name="preferences">Preferences</string>
+    <string name="preferences_description">Manage reminders, appearance, and saved activity data.</string>
+    <string name="reminder_status_off">Reminder is off</string>
+    <string name="reminder_status_on">Enabled · next reminder around 8:00 PM</string>
+    <string name="test_reminder">Send test reminder</string>
+    <string name="test_reminder_sent">Test reminder sent</string>
+    <string name="select_activity_date">Select activity date</string>
+    <string name="selected_date_value">Date: %1$s</string>
+    <string name="go_back">Go back</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Light theme backgrounds -->
+    <color name="background">#F7F8FC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EEF0F7</color>
+
+    <!-- Light theme text -->
+    <color name="text_primary">#191B22</color>
+    <color name="text_secondary">#686B78</color>
+
+    <!-- Borders and progress backgrounds -->
+    <color name="outline">#DDE0EA</color>
+    <color name="progress_track">#E8EAF1</color>
+
+    <!-- Primary indigo -->
+    <color name="primary">#5966E8</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#E8EAFF</color>
+
+    <!-- Secondary green -->
+    <color name="secondary">#178A68</color>
+    <color name="secondary_container">#DDF5EC</color>
+
+    <!-- Orange accent -->
+    <color name="accent_orange">#D87512</color>
+    <color name="accent_orange_container">#FFF0DE</color>
+
+    <!-- Error -->
+    <color name="error">#BA1A1A</color>
+
+</resources>
